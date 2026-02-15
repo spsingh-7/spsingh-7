@@ -17,8 +17,8 @@
 
 **Verification & Design:**
 - Testbench development and code linting
-- PCIe protocol verification and BAR programming
-- Constraint-based verification
+- PCIe protocol verification
+- Constrained-random verification
 - Digital circuit design
 
 **Tools:**
