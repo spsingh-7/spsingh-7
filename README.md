@@ -31,7 +31,7 @@
 - ✅ Resolved 500+ lint errors in comprehensive testbench code linting
 - ✅ Contributed to PCIe protocol verification workflows at NVIDIA
 - ✅ Developed Perl automation scripts for PCIe initialization analysis
-- ✅ Expertise in SystemVerilog testbench architecture and UVM methodology
+- ✅ Proficient in SystemVerilog testbench architecture and UVM methodology
 
 ## 📚 Current Focus
 
