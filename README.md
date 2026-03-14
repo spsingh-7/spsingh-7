@@ -13,7 +13,8 @@
 **Languages & Tools:**
 - SystemVerilog, UVM, Verilog
 - Perl scripting for automation
-- C/C++
+- MATLAB
+- Python
 
 **Verification & Design:**
 - Testbench development and code linting
@@ -22,9 +23,16 @@
 - Digital circuit design
 
 **Tools:**
+- Synopsys VCS Simulator
 - Verdi (waveform debugging)
+- Cadence Xcelium Simulator
 - LTSpice, ngspice (circuit simulation)
-- FPGA development tools
+
+**Digital Protocols**
+- PCIe
+- SPI
+- I2C
+- UART
 
 ## 🚀 Professional Highlights
 
@@ -34,8 +42,6 @@
 - ✅ Proficient in SystemVerilog testbench architecture and UVM methodology
 
 ## 📚 Current Focus
-
-- Preparing for interviews at major tech companies
 - Advanced verification techniques and methodologies
 - Hardware design and architecture optimization
 
