@@ -37,11 +37,9 @@ Design Verification Engineer with experience building scalable UVM environments,
 
 ## 💻 Featured Projects
 
-*(💡 **Pro Tip:** Pin 2-3 repositories to your profile that showcase your SystemVerilog/UVM or Python/Perl automation code. Recruiters look for actual code!)*
-
-* **[UVM Packet Router Testbench]** - A layered UVM testbench featuring custom agents, TLM scoreboards, and constrained-random sequences. *(https://github.com/spsingh-7/YAPP_Verification.git)*
+* **[UVM Packet Router Testbench]** - A layered UVM testbench featuring custom agents, TLM scoreboards, and constrained-random sequences. *[YAPP Verification](https://github.com/spsingh-7/YAPP_Verification.git)*
 * **[PCIe Init Automation Scripts]** - Python/Perl scripts designed to automate initialization validation and streamline bug tracking.
-* **[Standard Cell Characterization]** - Automation scripts for PVT corner-sweep verification and data extraction. *(Link to repo)*
+* **[Standard Cell Characterization]** - Automation scripts for PVT corner-sweep verification and data extraction.
 
 ---
 
